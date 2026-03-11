@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛡️ OmniShield — Smart Healthcare Disease Surveillance PWA
 
 > Zero-Knowledge · Local-First · PostGIS Outbreak Intelligence · Claude AI
@@ -132,3 +133,6 @@ omnishield/
 | E2EE AES-GCM-256 | ✅ |
 | GitHub CI workflow | ✅ |
 | v0.1 tag script | ✅ |
+=======
+# omnisheild-
+>>>>>>> b440faa75e58a9182528c978239c99033d672a2a
